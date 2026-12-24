@@ -50,8 +50,8 @@
   <!-- Top Artisan Dashboard Header Strip -->
   <path d="M 2 12 Q 2 2 12 2 L 888 2 Q 898 2 898 12 L 898 30 L 2 30 Z" fill="#071917"/>
   <line x1="2" y1="30" x2="898" y2="30" stroke="#1b3834" stroke-width="1"/>
-  <text x="18" y="20" class="hb-mono" font-size="11" font-weight="700" fill="#e2e8f0">LARAVEL ARTISAN</text>
-  <text x="150" y="20" class="hb-mono" font-size="10.5" fill="#5eead4">// github.com/ImRutz</text>
+  <text x="18" y="20" class="hb-mono" font-size="11" font-weight="700" fill="#e2e8f0">PYTHON</text>
+  <text x="90" y="20" class="hb-mono" font-size="10.5" fill="#5eead4">// github.com/ImRutz</text>
   <g transform="translate(808, 8)">
     <rect width="74" height="15" rx="3" fill="#052e2b" stroke="#10b981" stroke-opacity="0.55"/>
     <circle cx="11" cy="7.5" r="2.8" fill="#10b981" class="hb-pulse"/>
