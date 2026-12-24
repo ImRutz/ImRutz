@@ -46,7 +46,7 @@
     <td>
       <h3>Favourite Daily Tool: <code>python</code></h3>
       <p>
-        Pintu utama alur kerja harian: scripting, automation, dan prototyping API dengan Python — dari skrip kecil sampai tooling backend ringan.<br/>
+        Daily-driver entry point for everyday work: scripting, automation, and API prototyping in Python — from small scripts to lightweight backend tooling.<br/>
         <code>mode: daily_driver</code> · <code>role: scripting_automation</code> · <code>status: ACTIVE</code>
       </p>
     </td>
@@ -78,7 +78,7 @@
     <td>
       <h3>Favourite Daily AI Agent: <code>OpenCode</code></h3>
       <p>
-        Agen AI harian utama untuk alur kerja coding sehari-hari: baca repo, ubah kode, refactor, debugging, dan riset teknologi langsung dari terminal.<br/>
+        Main daily AI agent for everyday coding work: read repos, edit code, refactor, debug, and research tech directly from the terminal.<br/>
         <code>mode: daily_driver</code> · <code>role: ai_coding</code> · <code>status: ACTIVE</code>
       </p>
     </td>
