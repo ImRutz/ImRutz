@@ -149,7 +149,7 @@ rutz@imrutz:~$ ./whoami --profile
 ### `07 / API BATTLE ARENA`
 
 <p align="center">
-  <img src="./assets/battle-arena.svg" alt="API Battle Arena — Laravel vs Legacy PHP" width="100%" />
+  <img src="./assets/battle-arena.svg" alt="API Battle Arena — Python vs Rust" width="100%" />
 </p>
 
 <p align="center">
