@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <b><code>LARAVEL × PHP × PYTHON × RUST × REST API</code></b><br/>
-  <sub>Backend Developer · building REST APIs with Laravel 8, MySQL, and Docker — plus Python &amp; Rust for scripts, APIs, and systems work.</sub>
+  <b><code>LARAVEL × PHP × PYTHON × RUST × HTML × CSS × JS × REST API</code></b><br/>
+  <sub>Backend Developer · building REST APIs with Laravel 8, MySQL, and Docker — plus Python &amp; Rust for scripts, APIs, and systems work, and HTML, CSS &amp; JavaScript on the frontend.</sub>
 </p>
 
 ---
@@ -32,6 +32,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-1.x-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 
 ---
@@ -63,6 +69,9 @@
 | **Framework** | **Laravel 8** | REST API, routing, Eloquent & migration |
 | **Language** | **PHP 8** | Business logic & backend processing |
 | **Language** | **Rust** | Systems programming, CLI, memory-safe tooling |
+| **Language** | **HTML5** | Semantic markup, accessible page structure |
+| **Language** | **CSS3** | Responsive layout, theming & animation |
+| **Language** | **JavaScript** | DOM interaction, Fetch API, browser tooling |
 | **Database** | **MySQL** | Relational schema & queries |
 | **Tooling** | **Docker** | Local environment & deployment |
 
@@ -105,12 +114,13 @@ rutz@imrutz:~$ ./whoami --profile
 > name            : Rutz
 > location        : Indonesia
 > github          : github.com/ImRutz
-> projects        : laravel-api | laravel-belajar
+> projects        : rust-dupfind | python-api | python-toolkit | laravel-api | laravel-belajar
 > socials         : Facebook (PravaneoDiaz)
 > focus           : Laravel · REST API · Backend Development
 > stack           : PHP, Laravel 8, Python 3, Rust, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
+> frontend_stack  : HTML5, CSS3, JavaScript (vanilla, no framework)
 > favorite_tool   : python (Daily Driver)
-> toolkit_deck    : Python [Daily Driver] | Laravel [Framework] | PHP [Language] | Rust [Language] | MySQL [Database] | Docker [Tooling]
+> toolkit_deck    : Python [Daily Driver] | Laravel [Framework] | PHP [Language] | Rust [Language] | HTML [Language] | CSS [Language] | JavaScript [Language] | MySQL [Database] | Docker [Tooling]
 > favorite_agent  : OpenCode (Daily Driver)
 > ai_command_deck : OpenCode [Daily] | Claude [Design] | Gemini [Free/Research] | Codex [Problem Solving]
 ```
@@ -120,12 +130,30 @@ rutz@imrutz:~$ ./whoami --profile
 ### `05 / DEPLOYED NODES`
 
 <p align="center">
+  <a href="https://github.com/ImRutz/rust-dupfind">
+    <img src="https://img.shields.io/badge/Repo-rust--dupfind-FB923C?style=for-the-badge&logo=rust&logoColor=white" alt="rust-dupfind" />
+  </a>
+  <a href="https://github.com/ImRutz/python-api">
+    <img src="https://img.shields.io/badge/Repo-python--api-3776AB?style=for-the-badge&logo=fastapi&logoColor=white" alt="python-api" />
+  </a>
+  <a href="https://github.com/ImRutz/python-toolkit">
+    <img src="https://img.shields.io/badge/Repo-python--toolkit-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python-toolkit" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ImRutz/laravel-api">
     <img src="https://img.shields.io/badge/Repo-laravel--api-F59E0B?style=for-the-badge&logo=laravel&logoColor=white" alt="laravel-api" />
   </a>
   <a href="https://github.com/ImRutz/laravel-belajar">
     <img src="https://img.shields.io/badge/Repo-laravel--belajar-14B8A6?style=for-the-badge&logo=laravel&logoColor=white" alt="laravel-belajar" />
   </a>
+  <a href="https://github.com/ImRutz/portfolio">
+    <img src="https://img.shields.io/badge/Repo-portfolio-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="portfolio" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ImRutz?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-ImRutz-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>

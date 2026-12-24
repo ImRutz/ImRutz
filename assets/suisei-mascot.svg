@@ -63,5 +63,5 @@
   <text x="120" y="212" text-anchor="middle" class="sp-mono" font-size="10" font-weight="700" letter-spacing="1.6" fill="#fbbf24">HOSHIMACHI SUISEI</text>
   <circle cx="44" cy="208" r="2" fill="#34d399" class="sp-pulse"/>
   <circle cx="196" cy="208" r="2" fill="#34d399" class="sp-pulse"/>
-  <text x="120" y="227" text-anchor="middle" class="sp-mono" font-size="8" letter-spacing="0.9" fill="#ca8a04">PHP · LARAVEL · PYTHON · RUST</text>
+  <text x="120" y="227" text-anchor="middle" class="sp-mono" font-size="6.6" letter-spacing="0.4" fill="#ca8a04">PHP · LARAVEL · PYTHON · RUST · HTML · CSS · JS</text>
 </svg>
