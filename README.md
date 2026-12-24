@@ -44,10 +44,10 @@
       <img src="./assets/suisei-mascot.svg" width="145" alt="Hoshimachi Suisei Mascot" />
     </td>
     <td>
-      <h3>Favourite Daily Tool: <code>php artisan</code></h3>
+      <h3>Favourite Daily Tool: <code>python</code></h3>
       <p>
-        Pintu utama alur kerja backend sehari-hari: bikin model, migration, controller resource, lalu jalankan server untuk nguji endpoint.<br/>
-        <code>mode: daily_driver</code> · <code>role: backend_artisan</code> · <code>status: ACTIVE</code>
+        Pintu utama alur kerja harian: scripting, automation, dan prototyping API dengan Python — dari skrip kecil sampai tooling backend ringan.<br/>
+        <code>mode: daily_driver</code> · <code>role: scripting_automation</code> · <code>status: ACTIVE</code>
       </p>
     </td>
   </tr>
@@ -59,9 +59,9 @@
 
 | Category | Tool | Primary Role |
 | :--- | :--- | :--- |
-| **Daily Favorite** | **Laravel 8** | REST API, routing, Eloquent & migration |
+| **Daily Favorite** | **Python 3** | Scripts, automation, API prototyping |
+| **Framework** | **Laravel 8** | REST API, routing, Eloquent & migration |
 | **Language** | **PHP 8** | Business logic & backend processing |
-| **Language** | **Python 3** | Scripts, automation, API prototyping |
 | **Language** | **Rust** | Systems programming, CLI, memory-safe tooling |
 | **Database** | **MySQL** | Relational schema & queries |
 | **Tooling** | **Docker** | Local environment & deployment |
@@ -109,8 +109,8 @@ rutz@imrutz:~$ ./whoami --profile
 > socials         : Facebook (PravaneoDiaz)
 > focus           : Laravel · REST API · Backend Development
 > stack           : PHP, Laravel 8, Python 3, Rust, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
-> favorite_tool   : php artisan (Daily Driver)
-> toolkit_deck    : Laravel [Framework] | PHP [Language] | Python [Language] | Rust [Language] | MySQL [Database] | Docker [Tooling]
+> favorite_tool   : python (Daily Driver)
+> toolkit_deck    : Python [Daily Driver] | Laravel [Framework] | PHP [Language] | Rust [Language] | MySQL [Database] | Docker [Tooling]
 > favorite_agent  : OpenCode (Daily Driver)
 > ai_command_deck : OpenCode [Daily] | Claude [Design] | Gemini [Free/Research] | Codex [Problem Solving]
 ```
