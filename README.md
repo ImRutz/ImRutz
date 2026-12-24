@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=FBBF24&center=true&vCenter=true&width=720&lines=rutz%40imrutz%3A~%24+php+artisan+serve;rutz%40imrutz%3A~%24+python3+-m+uvicorn+app%3Amain;rutz%40imrutz%3A~%24+cargo+build+--release;rutz%40imrutz%3A~%24+php+artisan+migrate+--seed;rutz%40imrutz%3A~%24+composer+install+%26%26+php+artisan+test" alt="Animated Terminal Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=720&lines=rutz%40imrutz%3A~%24+php+artisan+serve;rutz%40imrutz%3A~%24+python3+-m+uvicorn+app%3Amain;rutz%40imrutz%3A~%24+cargo+build+--release;rutz%40imrutz%3A~%24+php+artisan+migrate+--seed;rutz%40imrutz%3A~%24+composer+install+%26%26+php+artisan+test" alt="Animated Terminal Typing" />
 </p>
 
 <p align="center">
