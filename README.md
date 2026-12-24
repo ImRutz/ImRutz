@@ -41,7 +41,7 @@
 <table>
   <tr>
     <td width="165" align="center">
-      <img src="./assets/artisan-mascot.svg" width="145" alt="Artisan Mascot" />
+      <img src="./assets/suisei-mascot.svg" width="145" alt="Hoshimachi Suisei Mascot" />
     </td>
     <td>
       <h3>Favourite Daily Tool: <code>php artisan</code></h3>
