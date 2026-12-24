@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 136" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="100%" height="100%">
   <defs>
     <linearGradient id="dk-bg" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#040d0c"/>
@@ -13,67 +13,93 @@
     .dk-d2 { animation-delay: 0.4s; }
     .dk-d3 { animation-delay: 0.8s; }
     .dk-d4 { animation-delay: 1.2s; }
+    .dk-d5 { animation-delay: 1.6s; }
+    .dk-d6 { animation-delay: 2.0s; }
     .dk-b1 { animation: dkLoad 2.6s ease-in-out infinite alternate; }
     .dk-b2 { animation: dkLoad 3.1s ease-in-out infinite alternate 0.4s; }
     .dk-b3 { animation: dkLoad 2.8s ease-in-out infinite alternate 0.7s; }
     .dk-b4 { animation: dkLoad 2.4s ease-in-out infinite alternate 1.0s; }
+    .dk-b5 { animation: dkLoad 3.0s ease-in-out infinite alternate 1.3s; }
+    .dk-b6 { animation: dkLoad 2.7s ease-in-out infinite alternate 1.6s; }
     .dk-flow { stroke-dasharray: 6 6; animation: dkFlow 1.8s linear infinite; }
     @keyframes dkPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
     @keyframes dkLoad { 0% { transform: scaleX(0.66); } 100% { transform: scaleX(1); } }
     @keyframes dkFlow { to { stroke-dashoffset: -24; } }
 </style>
 
-  <rect width="900" height="136" rx="10" fill="url(#dk-bg)"/>
-  <rect x="1" y="1" width="898" height="134" rx="9" fill="none" stroke="#163532" stroke-width="1.2"/>
+  <rect width="900" height="240" rx="10" fill="url(#dk-bg)"/>
+  <rect x="1" y="1" width="898" height="238" rx="9" fill="none" stroke="#163532" stroke-width="1.2"/>
 
   <text x="16" y="21" class="dk-mono" font-size="10" font-weight="700" fill="#5eead4">// ARTISAN TOOLKIT DECK</text>
-  <text x="884" y="21" text-anchor="end" class="dk-mono" font-size="9.5" fill="#ca8a04">daily_stack: <tspan fill="#34d399">active</tspan></text>
+  <text x="884" y="21" text-anchor="end" class="dk-mono" font-size="9.5" fill="#ca8a04">daily_stack: <tspan fill="#34d399">active</tspan> · <tspan fill="#38bdf8">python</tspan> + <tspan fill="#fb923c">rust</tspan> loaded</text>
 
   <g>
-    <rect x="16" y="32" width="209" height="90" rx="6" fill="#051412" stroke="#163532" stroke-width="1.2"/>
-    <rect x="16" y="32" width="4" height="90" rx="2" fill="#fbbf24"/>
-    <circle cx="212" cy="45" r="2.6" fill="#fbbf24" class="dk-pulse dk-d1"/>
-    <text x="32" y="52" class="dk-mono" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#fbbf24">FRAMEWORK</text>
-    <text x="32" y="75" class="dk-mono" font-size="18" font-weight="700" fill="#f8fafc">LARAVEL 8</text>
-    <text x="32" y="90" class="dk-mono" font-size="9" fill="#94a3b8">REST API · Eloquent · Schema</text>
-    <rect x="32" y="97" width="177" height="5" rx="2.5" fill="#0f2a27"/>
-    <rect x="32" y="97" width="163" height="5" rx="2.5" fill="#fbbf24" class="dk-b1" style="transform-origin:32px 96px"/>
+    <rect x="16" y="34" width="280" height="90" rx="6" fill="#051412" stroke="#163532" stroke-width="1.2"/>
+    <rect x="16" y="34" width="4" height="90" rx="2" fill="#fbbf24"/>
+    <circle cx="283" cy="47" r="2.6" fill="#fbbf24" class="dk-pulse dk-d1"/>
+    <text x="32" y="54" class="dk-mono" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#fbbf24">FRAMEWORK</text>
+    <text x="32" y="77" class="dk-mono" font-size="18" font-weight="700" fill="#f8fafc">LARAVEL 8</text>
+    <text x="32" y="92" class="dk-mono" font-size="9" fill="#94a3b8">REST API · Eloquent · Schema</text>
+    <rect x="32" y="99" width="248" height="5" rx="2.5" fill="#0f2a27"/>
+    <rect x="32" y="99" width="228" height="5" rx="2.5" fill="#fbbf24" class="dk-b1" style="transform-origin:32px 98px"/>
   </g>
   <g>
-    <rect x="237" y="32" width="209" height="90" rx="6" fill="#051412" stroke="#163532" stroke-width="1.2"/>
-    <rect x="237" y="32" width="4" height="90" rx="2" fill="#2dd4bf"/>
-    <circle cx="433" cy="45" r="2.6" fill="#2dd4bf" class="dk-pulse dk-d2"/>
-    <text x="253" y="52" class="dk-mono" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#2dd4bf">LANGUAGE</text>
-    <text x="253" y="75" class="dk-mono" font-size="18" font-weight="700" fill="#f8fafc">PHP 8</text>
-    <text x="253" y="90" class="dk-mono" font-size="9" fill="#94a3b8">Backend logic · OOP</text>
-    <rect x="253" y="97" width="177" height="5" rx="2.5" fill="#0f2a27"/>
-    <rect x="253" y="97" width="156" height="5" rx="2.5" fill="#2dd4bf" class="dk-b2" style="transform-origin:253px 96px"/>
+    <rect x="310" y="34" width="280" height="90" rx="6" fill="#051412" stroke="#163532" stroke-width="1.2"/>
+    <rect x="310" y="34" width="4" height="90" rx="2" fill="#2dd4bf"/>
+    <circle cx="577" cy="47" r="2.6" fill="#2dd4bf" class="dk-pulse dk-d2"/>
+    <text x="326" y="54" class="dk-mono" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#2dd4bf">LANGUAGE</text>
+    <text x="326" y="77" class="dk-mono" font-size="18" font-weight="700" fill="#f8fafc">PHP 8</text>
+    <text x="326" y="92" class="dk-mono" font-size="9" fill="#94a3b8">Backend logic · OOP</text>
+    <rect x="326" y="99" width="248" height="5" rx="2.5" fill="#0f2a27"/>
+    <rect x="326" y="99" width="218" height="5" rx="2.5" fill="#2dd4bf" class="dk-b2" style="transform-origin:326px 98px"/>
   </g>
   <g>
-    <rect x="458" y="32" width="209" height="90" rx="6" fill="#051412" stroke="#163532" stroke-width="1.2"/>
-    <rect x="458" y="32" width="4" height="90" rx="2" fill="#c084fc"/>
-    <circle cx="654" cy="45" r="2.6" fill="#c084fc" class="dk-pulse dk-d3"/>
-    <text x="474" y="52" class="dk-mono" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#c084fc">DATABASE</text>
-    <text x="474" y="75" class="dk-mono" font-size="18" font-weight="700" fill="#f8fafc">MYSQL</text>
-    <text x="474" y="90" class="dk-mono" font-size="9" fill="#94a3b8">Schema · Relation · Query</text>
-    <rect x="474" y="97" width="177" height="5" rx="2.5" fill="#0f2a27"/>
-    <rect x="474" y="97" width="149" height="5" rx="2.5" fill="#c084fc" class="dk-b3" style="transform-origin:474px 96px"/>
+    <rect x="604" y="34" width="280" height="90" rx="6" fill="#051412" stroke="#163532" stroke-width="1.2"/>
+    <rect x="604" y="34" width="4" height="90" rx="2" fill="#38bdf8"/>
+    <circle cx="871" cy="47" r="2.6" fill="#38bdf8" class="dk-pulse dk-d3"/>
+    <text x="620" y="54" class="dk-mono" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#38bdf8">LANGUAGE</text>
+    <text x="620" y="77" class="dk-mono" font-size="18" font-weight="700" fill="#f8fafc">PYTHON 3</text>
+    <text x="620" y="92" class="dk-mono" font-size="9" fill="#94a3b8">Scripts · Automation · API</text>
+    <rect x="620" y="99" width="248" height="5" rx="2.5" fill="#0f2a27"/>
+    <rect x="620" y="99" width="198" height="5" rx="2.5" fill="#38bdf8" class="dk-b3" style="transform-origin:620px 98px"/>
   </g>
   <g>
-    <rect x="679" y="32" width="209" height="90" rx="6" fill="#051412" stroke="#163532" stroke-width="1.2"/>
-    <rect x="679" y="32" width="4" height="90" rx="2" fill="#10b981"/>
-    <circle cx="875" cy="45" r="2.6" fill="#10b981" class="dk-pulse dk-d4"/>
-    <text x="695" y="52" class="dk-mono" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#10b981">TOOLING</text>
-    <text x="695" y="75" class="dk-mono" font-size="18" font-weight="700" fill="#f8fafc">DOCKER</text>
-    <text x="695" y="90" class="dk-mono" font-size="9" fill="#94a3b8">Local dev · Reproducible env</text>
-    <rect x="695" y="97" width="177" height="5" rx="2.5" fill="#0f2a27"/>
-    <rect x="695" y="97" width="138" height="5" rx="2.5" fill="#10b981" class="dk-b4" style="transform-origin:695px 96px"/>
+    <rect x="16" y="138" width="280" height="90" rx="6" fill="#051412" stroke="#163532" stroke-width="1.2"/>
+    <rect x="16" y="138" width="4" height="90" rx="2" fill="#fb923c"/>
+    <circle cx="283" cy="151" r="2.6" fill="#fb923c" class="dk-pulse dk-d4"/>
+    <text x="32" y="158" class="dk-mono" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#fb923c">LANGUAGE</text>
+    <text x="32" y="181" class="dk-mono" font-size="18" font-weight="700" fill="#f8fafc">RUST</text>
+    <text x="32" y="196" class="dk-mono" font-size="9" fill="#94a3b8">Systems · CLI · Memory safe</text>
+    <rect x="32" y="203" width="248" height="5" rx="2.5" fill="#0f2a27"/>
+    <rect x="32" y="203" width="184" height="5" rx="2.5" fill="#fb923c" class="dk-b4" style="transform-origin:32px 202px"/>
+  </g>
+  <g>
+    <rect x="310" y="138" width="280" height="90" rx="6" fill="#051412" stroke="#163532" stroke-width="1.2"/>
+    <rect x="310" y="138" width="4" height="90" rx="2" fill="#c084fc"/>
+    <circle cx="577" cy="151" r="2.6" fill="#c084fc" class="dk-pulse dk-d5"/>
+    <text x="326" y="158" class="dk-mono" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#c084fc">DATABASE</text>
+    <text x="326" y="181" class="dk-mono" font-size="18" font-weight="700" fill="#f8fafc">MYSQL</text>
+    <text x="326" y="196" class="dk-mono" font-size="9" fill="#94a3b8">Schema · Relation · Query</text>
+    <rect x="326" y="203" width="248" height="5" rx="2.5" fill="#0f2a27"/>
+    <rect x="326" y="203" width="208" height="5" rx="2.5" fill="#c084fc" class="dk-b5" style="transform-origin:326px 202px"/>
+  </g>
+  <g>
+    <rect x="604" y="138" width="280" height="90" rx="6" fill="#051412" stroke="#163532" stroke-width="1.2"/>
+    <rect x="604" y="138" width="4" height="90" rx="2" fill="#10b981"/>
+    <circle cx="871" cy="151" r="2.6" fill="#10b981" class="dk-pulse dk-d6"/>
+    <text x="620" y="158" class="dk-mono" font-size="8.5" font-weight="700" letter-spacing="1.4" fill="#10b981">TOOLING</text>
+    <text x="620" y="181" class="dk-mono" font-size="18" font-weight="700" fill="#f8fafc">DOCKER</text>
+    <text x="620" y="196" class="dk-mono" font-size="9" fill="#94a3b8">Local dev · Reproducible env</text>
+    <rect x="620" y="203" width="248" height="5" rx="2.5" fill="#0f2a27"/>
+    <rect x="620" y="203" width="193" height="5" rx="2.5" fill="#10b981" class="dk-b6" style="transform-origin:620px 202px"/>
   </g>
 
-  <line x1="222" y1="77" x2="240" y2="77" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="1.4" class="dk-flow"/>
-  <circle cx="231" cy="77" r="2.4" fill="#fbbf24" class="dk-pulse"/>
-  <line x1="443" y1="77" x2="461" y2="77" stroke="#2dd4bf" stroke-opacity="0.7" stroke-width="1.4" class="dk-flow"/>
-  <circle cx="452" cy="77" r="2.4" fill="#2dd4bf" class="dk-pulse"/>
-  <line x1="664" y1="77" x2="682" y2="77" stroke="#c084fc" stroke-opacity="0.7" stroke-width="1.4" class="dk-flow"/>
-  <circle cx="673" cy="77" r="2.4" fill="#c084fc" class="dk-pulse"/>
+  <line x1="298" y1="79" x2="308" y2="79" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="1.4" class="dk-flow"/>
+  <circle cx="303" cy="79" r="2.4" fill="#fbbf24" class="dk-pulse"/>
+  <line x1="592" y1="79" x2="602" y2="79" stroke="#2dd4bf" stroke-opacity="0.7" stroke-width="1.4" class="dk-flow"/>
+  <circle cx="597" cy="79" r="2.4" fill="#2dd4bf" class="dk-pulse"/>
+  <line x1="298" y1="183" x2="308" y2="183" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="1.4" class="dk-flow"/>
+  <circle cx="303" cy="183" r="2.4" fill="#fbbf24" class="dk-pulse"/>
+  <line x1="592" y1="183" x2="602" y2="183" stroke="#2dd4bf" stroke-opacity="0.7" stroke-width="1.4" class="dk-flow"/>
+  <circle cx="597" cy="183" r="2.4" fill="#2dd4bf" class="dk-pulse"/>
 </svg>

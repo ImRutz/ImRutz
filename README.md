@@ -8,12 +8,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=FBBF24&center=true&vCenter=true&width=720&lines=rutz%40imrutz%3A~%24+php+artisan+serve;rutz%40imrutz%3A~%24+php+artisan+migrate+--seed;rutz%40imrutz%3A~%24+curl+-X+POST+%2Fapi%2Fartikel;rutz%40imrutz%3A~%24+composer+install+%26%26+php+artisan+test" alt="Animated Terminal Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=FBBF24&center=true&vCenter=true&width=720&lines=rutz%40imrutz%3A~%24+php+artisan+serve;rutz%40imrutz%3A~%24+python3+-m+uvicorn+app%3Amain;rutz%40imrutz%3A~%24+cargo+build+--release;rutz%40imrutz%3A~%24+php+artisan+migrate+--seed;rutz%40imrutz%3A~%24+composer+install+%26%26+php+artisan+test" alt="Animated Terminal Typing" />
 </p>
 
 <p align="center">
-  <b><code>LARAVEL × PHP × REST API</code></b><br/>
-  <sub>Backend Developer · building REST APIs with Laravel 8, MySQL, and Docker — one endpoint at a time.</sub>
+  <b><code>LARAVEL × PHP × PYTHON × RUST × REST API</code></b><br/>
+  <sub>Backend Developer · building REST APIs with Laravel 8, MySQL, and Docker — plus Python &amp; Rust for scripts, APIs, and systems work.</sub>
 </p>
 
 ---
@@ -21,12 +21,17 @@
 ### `01 / TECH STACK`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,docker,git,postman,html,css,js,vscode&perline=5&theme=dark" alt="PHP, Laravel, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript, VS Code" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,rust,mysql,docker,git,postman,html,css,js,vscode&perline=6&theme=dark" alt="PHP, Laravel, Python, Rust, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript, VS Code" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Laravel%208-Framework-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 8" />
   <img src="https://img.shields.io/badge/REST%20API-Backend-0F766E?style=for-the-badge&logo=json&logoColor=white" alt="REST API" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-1.x-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
 </p>
 
 ---
@@ -56,6 +61,8 @@
 | :--- | :--- | :--- |
 | **Daily Favorite** | **Laravel 8** | REST API, routing, Eloquent & migration |
 | **Language** | **PHP 8** | Business logic & backend processing |
+| **Language** | **Python 3** | Scripts, automation, API prototyping |
+| **Language** | **Rust** | Systems programming, CLI, memory-safe tooling |
 | **Database** | **MySQL** | Relational schema & queries |
 | **Tooling** | **Docker** | Local environment & deployment |
 
@@ -71,9 +78,9 @@ rutz@imrutz:~$ ./whoami --profile
 > projects        : laravel-api | laravel-belajar
 > socials         : Facebook (PravaneoDiaz)
 > focus           : Laravel · REST API · Backend Development
-> stack           : PHP, Laravel 8, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
+> stack           : PHP, Laravel 8, Python 3, Rust, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
 > favorite_tool   : php artisan (Daily Driver)
-> toolkit_deck    : Laravel [Framework] | PHP [Language] | MySQL [Database] | Docker [Tooling]
+> toolkit_deck    : Laravel [Framework] | PHP [Language] | Python [Language] | Rust [Language] | MySQL [Database] | Docker [Tooling]
 ```
 
 ---

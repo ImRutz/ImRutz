@@ -56,7 +56,7 @@
   <text x="184" y="76" class="hb-mono" font-size="14" font-weight="700" fill="#5eead4">// backend_artisan</text>
 
   <!-- Subtitle -->
-  <text x="25" y="99" class="hb-mono" font-size="11" fill="#eab308">› Laravel &amp; REST API Terminal · Powered by PHP 8 · Laravel 8</text>
+  <text x="25" y="99" class="hb-mono" font-size="11" fill="#eab308">› Laravel &amp; REST API Terminal · PHP 8 · Laravel 8 · <tspan fill="#38bdf8">Python</tspan> · <tspan fill="#fb923c">Rust</tspan></text>
 
   <!-- Golden-Amber Bordered Inner Terminal Box -->
   <rect x="24" y="108" width="852" height="168" rx="4" fill="#020707" stroke="#d97706" stroke-width="1.15"/>
@@ -127,7 +127,7 @@
   <text x="244" y="201" class="hb-mono" font-size="10.5" fill="#eab308">Projects     : <tspan fill="#5eead4">laravel-api</tspan> <tspan fill="#78350f">|</tspan> <tspan fill="#5eead4">laravel-belajar</tspan></text>
   <text x="244" y="218" class="hb-mono" font-size="10.5" fill="#eab308">Socials      : <tspan fill="#fde68a">Facebook @PravaneoDiaz</tspan></text>
   <text x="244" y="235" class="hb-mono" font-size="10.5" fill="#eab308">Focus        : <tspan fill="#facc15">Laravel · REST API · Backend Development</tspan></text>
-  <text x="244" y="252" class="hb-mono" font-size="10.5" fill="#eab308">Core Stack   : <tspan fill="#fde68a">PHP, Laravel 8, MySQL, Docker, Git</tspan></text>
+  <text x="244" y="252" class="hb-mono" font-size="10.5" fill="#eab308">Core Stack   : <tspan fill="#fde68a">PHP, Laravel 8, MySQL, Docker, Git, <tspan fill="#38bdf8">Python</tspan>, <tspan fill="#fb923c">Rust</tspan></tspan></text>
   <text x="244" y="268" class="hb-mono" font-size="10" fill="#ca8a04">Status       : <tspan fill="#34d399">open to collaborate</tspan></text>
 
   <!-- Bottom Live Prompt Bar -->
