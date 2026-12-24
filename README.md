@@ -1,40 +1,118 @@
-<h1 align="center">Hi, I'm Rutz 👋</h1>
+<!-- ===================================================================== -->
+<!--   RUTZ — LARAVEL ARTISAN TERMINAL GITHUB PROFILE                      -->
+<!--   Layout inspired by depoizon (Nur Riski Firdaus)                     -->
+<!-- ===================================================================== -->
 
 <p align="center">
-  Backend developer · Laravel &amp; PHP
+  <img src="./assets/hero-banner.svg" alt="Rutz Laravel Artisan Terminal Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=FBBF24&center=true&vCenter=true&width=720&lines=rutz%40imrutz%3A~%24+php+artisan+serve;rutz%40imrutz%3A~%24+php+artisan+migrate+--seed;rutz%40imrutz%3A~%24+curl+-X+POST+%2Fapi%2Fartikel;rutz%40imrutz%3A~%24+composer+install+%26%26+php+artisan+test" alt="Animated Terminal Typing" />
+</p>
+
+<p align="center">
+  <b><code>LARAVEL × PHP × REST API</code></b><br/>
+  <sub>Backend Developer · building REST APIs with Laravel 8, MySQL, and Docker — one endpoint at a time.</sub>
 </p>
 
 ---
 
-## About
-
-- 🔭 Currently building REST APIs with **Laravel 8**
-- 🌱 Learning: API resource, authentication, clean backend architecture
-- 🧰 Daily tools: PHP, Laravel, MySQL, Docker, Git
-- 📫 Reach me: open an issue on any repo or drop a message on GitHub
-
-## Featured projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [laravel-api](https://github.com/ImRutz/laravel-api) | REST API for articles and article categories — API Resource + `auth:api` | Laravel 8 · PHP |
-| [laravel-belajar](https://github.com/ImRutz/laravel-belajar) | "Belajar API dengan Framework Laravel" — 8 CRUD resources (artikel, berita, galeri, pengumuman + kategori) | Laravel 8 · PHP |
-
-## GitHub stats
+### `01 / TECH STACK`
 
 <p align="center">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ImRutz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ImRutz&layout=compact&theme=tokyonight&hide_border=true" height="165">
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,docker,git,postman,html,css,js,vscode&perline=5&theme=dark" alt="PHP, Laravel, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript, VS Code" />
 </p>
 
 <p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ImRutz&label=Profile%20views&color=0e75b6&style=flat">
+  <img src="https://img.shields.io/badge/Laravel%208-Framework-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 8" />
+  <img src="https://img.shields.io/badge/REST%20API-Backend-0F766E?style=for-the-badge&logo=json&logoColor=white" alt="REST API" />
+</p>
+
+---
+
+### `02 / ARTISAN COMMAND DECK`
+
+<table>
+  <tr>
+    <td width="165" align="center">
+      <img src="./assets/artisan-mascot.svg" width="145" alt="Artisan Mascot" />
+    </td>
+    <td>
+      <h3>Favourite Daily Tool: <code>php artisan</code></h3>
+      <p>
+        Pintu utama alur kerja backend sehari-hari: bikin model, migration, controller resource, lalu jalankan server untuk nguji endpoint.<br/>
+        <code>mode: daily_driver</code> · <code>role: backend_artisan</code> · <code>status: ACTIVE</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="./assets/command-deck.svg" alt="Artisan Toolkit Deck HUD" width="100%" />
+</p>
+
+| Category | Tool | Primary Role |
+| :--- | :--- | :--- |
+| **Daily Favorite** | **Laravel 8** | REST API, routing, Eloquent & migration |
+| **Language** | **PHP 8** | Business logic & backend processing |
+| **Database** | **MySQL** | Relational schema & queries |
+| **Tooling** | **Docker** | Local environment & deployment |
+
+---
+
+### `03 / ABOUT ME`
+
+```bash
+rutz@imrutz:~$ ./whoami --profile
+> name            : Rutz
+> location        : Indonesia
+> github          : github.com/ImRutz
+> projects        : laravel-api | laravel-belajar
+> socials         : Facebook (PravaneoDiaz)
+> focus           : Laravel · REST API · Backend Development
+> stack           : PHP, Laravel 8, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
+> favorite_tool   : php artisan (Daily Driver)
+> toolkit_deck    : Laravel [Framework] | PHP [Language] | MySQL [Database] | Docker [Tooling]
+```
+
+---
+
+### `04 / DEPLOYED NODES`
+
+<p align="center">
+  <a href="https://github.com/ImRutz/laravel-api">
+    <img src="https://img.shields.io/badge/Repo-laravel--api-F59E0B?style=for-the-badge&logo=laravel&logoColor=white" alt="laravel-api" />
+  </a>
+  <a href="https://github.com/ImRutz/laravel-belajar">
+    <img src="https://img.shields.io/badge/Repo-laravel--belajar-14B8A6?style=for-the-badge&logo=laravel&logoColor=white" alt="laravel-belajar" />
+  </a>
+  <a href="https://github.com/ImRutz?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-ImRutz-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+</p>
+
+---
+
+### `05 / CONNECT & SOCIALS`
+
+<p align="center">
+  <a href="https://github.com/ImRutz">
+    <img src="https://img.shields.io/badge/GitHub-ImRutz-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.facebook.com/PravaneoDiaz/">
+    <img src="https://img.shields.io/badge/Facebook-PravaneoDiaz-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+</p>
+
+---
+
+### `06 / API BATTLE ARENA`
+
+<p align="center">
+  <img src="./assets/battle-arena.svg" alt="API Battle Arena — Laravel vs Legacy PHP" width="100%" />
+</p>
+
+<p align="center">
+  <sub><code>[ SESSION_UPTIME: CONTINUOUS · NODE: RUTZ · LARAVEL ARTISAN TERMINAL ]</code></sub>
 </p>

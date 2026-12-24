@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ar-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04110f"/>
+      <stop offset="100%" stop-color="#020807"/>
+    </linearGradient>
+    <linearGradient id="ar-stage-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#061412"/>
+      <stop offset="50%" stop-color="#030c0b"/>
+      <stop offset="100%" stop-color="#061412"/>
+    </linearGradient>
+    <linearGradient id="ar-hp-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="ar-hp-red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <linearGradient id="ar-scan-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ar-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .ar-mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .ar-pulse { animation: arPulse 1.5s ease-in-out infinite; }
+    .ar-blink { animation: arBlink 1s steps(1) infinite; }
+    .ar-hp-l { animation: arHpL 2.8s ease-in-out infinite alternate; }
+    .ar-hp-r { animation: arHpR 2.2s ease-in-out infinite alternate; }
+    .ar-flow { stroke-dasharray: 8 8; animation: arFlow 1.8s linear infinite; }
+    .ar-scan { animation: arScan 6.5s linear infinite; }
+    @keyframes arPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes arBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes arHpL { 0% { transform: scaleX(0.9); } 100% { transform: scaleX(1); } }
+    @keyframes arHpR { 0% { transform: scaleX(0.55); } 100% { transform: scaleX(0.42); } }
+    @keyframes arFlow { to { stroke-dashoffset: -32; } }
+    @keyframes arScan { 0% { transform: translateY(-35px); } 100% { transform: translateY(325px); } }
+</style>
+
+  <rect width="900" height="316" rx="12" fill="url(#ar-bg)"/>
+  <rect x="1" y="1" width="898" height="314" rx="11" fill="none" stroke="#1e3a36" stroke-width="1.5"/>
+
+  <!-- header strip -->
+  <path d="M 2 12 Q 2 2 12 2 L 888 2 Q 898 2 898 12 L 898 30 L 2 30 Z" fill="#071917"/>
+  <line x1="2" y1="30" x2="898" y2="30" stroke="#1b3834" stroke-width="1"/>
+  <text x="18" y="20" class="ar-mono" font-size="11" font-weight="700" fill="#e2e8f0">API BATTLE ARENA</text>
+  <text x="160" y="20" class="ar-mono" font-size="10.5" fill="#5eead4">// LARAVEL vs LEGACY PHP · LIVE MATCH</text>
+  <g transform="translate(792, 8)">
+    <rect width="92" height="15" rx="3" fill="#2e0b0b" stroke="#ef4444" stroke-opacity="0.7"/>
+    <circle cx="11" cy="7.5" r="2.8" fill="#ef4444" class="ar-pulse"/>
+    <text x="19" y="11" class="ar-mono" font-size="9" font-weight="700" fill="#fca5a5">LIVE MATCH</text>
+  </g>
+
+  <!-- stage -->
+  <rect x="20" y="42" width="860" height="140" rx="8" fill="url(#ar-stage-bg)" stroke="#163532" stroke-width="1.2"/>
+
+  <!-- left fighter -->
+  <text x="40" y="72" class="ar-mono" font-size="21" font-weight="700" letter-spacing="1.5" fill="#fbbf24">LARAVEL</text>
+  <text x="40" y="87" class="ar-mono" font-size="9.5" fill="#5eead4">php artisan · REST API · Eloquent ORM</text>
+  <rect x="40" y="95" width="300" height="14" rx="4" fill="#0a201e" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="42" y="97" width="296" height="10" rx="3" fill="url(#ar-hp-grad)" class="ar-hp-l" style="transform-origin:42px 102px"/>
+  <text x="40" y="128" class="ar-mono" font-size="10" fill="#fde68a">ATK 98 <tspan fill="#78350f">·</tspan> DEF 92 <tspan fill="#78350f">·</tspan> SPD 95 <tspan fill="#78350f">·</tspan> <tspan fill="#34d399">HP 100%%</tspan></text>
+  <text x="40" y="146" class="ar-mono" font-size="9.5" fill="#ca8a04">passive: <tspan fill="#fde68a">eloquent_orm</tspan> — relasi &amp; migration otomatis</text>
+  <text x="40" y="164" class="ar-mono" font-size="9.5" fill="#ca8a04">skill: <tspan fill="#5eead4">Route::apiResource()</tspan> <tspan fill="#78350f">|</tspan> <tspan fill="#5eead4">php artisan test</tspan></text>
+
+  <!-- right fighter -->
+  <text x="860" y="72" text-anchor="end" class="ar-mono" font-size="21" font-weight="700" letter-spacing="1.5" fill="#f87171">LEGACY PHP</text>
+  <text x="860" y="87" text-anchor="end" class="ar-mono" font-size="9.5" fill="#fca5a5">manual query · copy-paste · satu file raksasa</text>
+  <rect x="560" y="95" width="300" height="14" rx="4" fill="#1f0b0b" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="562" y="97" width="296" height="10" rx="3" fill="url(#ar-hp-red)" class="ar-hp-r" style="transform-origin:562px 102px"/>
+  <text x="860" y="128" text-anchor="end" class="ar-mono" font-size="10" fill="#fecaca">ATK 61 <tspan fill="#78350f">·</tspan> DEF 58 <tspan fill="#78350f">·</tspan> SPD 40 <tspan fill="#78350f">·</tspan> <tspan fill="#f87171">HP 48%%</tspan></text>
+  <text x="860" y="146" text-anchor="end" class="ar-mono" font-size="9.5" fill="#ca8a04">passive: <tspan fill="#fecaca">raw_query</tspan> — query manual di tiap file</text>
+  <text x="860" y="164" text-anchor="end" class="ar-mono" font-size="9.5" fill="#ca8a04">skill: <tspan fill="#fca5a5">var_dump()</tspan> <tspan fill="#78350f">|</tspan> <tspan fill="#fca5a5">edit 14 file manual</tspan></text>
+
+  <!-- VS emblem -->
+  <circle cx="450" cy="108" r="31" fill="#0a201e" stroke="#fbbf24" stroke-opacity="0.8" stroke-width="1.4"/>
+  <circle cx="450" cy="108" r="25" fill="none" stroke="#fbbf24" stroke-opacity="0.25" stroke-width="1" class="ar-pulse"/>
+  <text x="450" y="115" text-anchor="middle" class="ar-mono" font-size="25" font-weight="700" fill="#fbbf24" filter="url(#ar-glow)">VS</text>
+  <text x="450" y="62" text-anchor="middle" class="ar-mono" font-size="9" fill="#ca8a04">ROUND 8</text>
+  <text x="450" y="164" text-anchor="middle" class="ar-mono ar-pulse" font-size="9" fill="#34d399">● LIVE</text>
+
+  <!-- dashed flow between fighters -->
+  <line x1="342" y1="102" x2="417" y2="102" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.4" class="ar-flow"/>
+  <line x1="558" y1="102" x2="483" y2="102" stroke="#ef4444" stroke-opacity="0.45" stroke-width="1.4" class="ar-flow"/>
+
+  <!-- battle log -->
+  <rect x="20" y="194" width="560" height="100" rx="6" fill="#020707" stroke="#d97706" stroke-width="1.15"/>
+  <text x="34" y="207" class="ar-mono" font-size="9" font-weight="700" letter-spacing="1.4" fill="#facc15">▾ BATTLE LOG</text>
+  <text x="566" y="207" text-anchor="end" class="ar-mono" font-size="9" fill="#ca8a04">[tail -f]</text>
+  <text x="34" y="224" class="ar-mono" font-size="10" fill="#5eead4">&gt; POST /api/artikel → <tspan fill="#34d399" font-weight="700">201 Created</tspan></text><text x="560" y="224" text-anchor="end" class="ar-mono" font-size="10" font-weight="700" fill="#fbbf24">+200 XP</text>
+    <text x="34" y="240" class="ar-mono" font-size="10" fill="#5eead4">&gt; Route::apiResource('artikel', ...) <tspan fill="#34d399" font-weight="700">OK</tspan></text><text x="560" y="240" text-anchor="end" class="ar-mono" font-size="10" font-weight="700" fill="#fbbf24">+120</text>
+    <text x="34" y="256" class="ar-mono" font-size="10" fill="#5eead4">&gt; php artisan migrate → <tspan fill="#34d399" font-weight="700">12 tables</tspan></text><text x="560" y="256" text-anchor="end" class="ar-mono" font-size="10" font-weight="700" fill="#fbbf24">+150</text>
+    <text x="34" y="272" class="ar-mono" font-size="10" fill="#f87171">&gt; Legacy edit 14 file manual <tspan fill="#ef4444" font-weight="700">CRIT!</tspan></text><text x="560" y="272" text-anchor="end" class="ar-mono" font-size="10" font-weight="700" fill="#f87171">-80</text>
+    <text x="34" y="288" class="ar-mono" font-size="10" fill="#5eead4">&gt; php artisan test → <tspan fill="#34d399" font-weight="700">ALL PASS</tspan></text><text x="560" y="288" text-anchor="end" class="ar-mono" font-size="10" font-weight="700" fill="#facc15">WIN</text>
+
+  <!-- scoreboard -->
+  <rect x="592" y="194" width="288" height="100" rx="6" fill="#020707" stroke="#163532" stroke-width="1.15"/>
+  <text x="606" y="211" class="ar-mono" font-size="9" font-weight="700" letter-spacing="1.4" fill="#5eead4">▾ SCOREBOARD</text>
+  <text x="606" y="236" class="ar-mono" font-size="17" font-weight="700" fill="#fbbf24">LARAVEL <tspan fill="#fde68a">9800</tspan></text>
+  <text x="606" y="256" class="ar-mono" font-size="12" fill="#f87171">LEGACY PHP 4200</text>
+  <rect x="606" y="265" width="260" height="4" rx="2" fill="#0f2a27"/>
+  <rect x="606" y="265" width="212" height="4" rx="2" fill="#fbbf24"/>
+  <text x="606" y="285" class="ar-mono" font-size="9" fill="#34d399">COMBO x8 <tspan fill="#78350f">·</tspan> <tspan fill="#5eead4">ALL TESTS PASS</tspan></text>
+
+  <!-- footer -->
+  <text x="26" y="309" class="ar-mono" font-size="10" fill="#34d399">&gt; ready <tspan fill="#52525b">|</tspan> <tspan fill="#eab308">artisan</tspan> <tspan fill="#52525b">|</tspan> <tspan fill="#facc15">Rutz</tspan> <tspan fill="#52525b">|</tspan> <tspan fill="#5eead4">Laravel Mode</tspan></text>
+  <text x="874" y="309" text-anchor="end" class="ar-mono" font-size="10" fill="#ca8a04">RUTZ // ARTISAN</text>
+
+  <!-- CRT scanline -->
+  <rect x="0" y="0" width="900" height="32" fill="url(#ar-scan-grad)" class="ar-scan"/>
+</svg>
