@@ -68,7 +68,37 @@
 
 ---
 
-### `03 / ABOUT ME`
+### `03 / AI COMMAND DECK`
+
+<table>
+  <tr>
+    <td width="165" align="center">
+      <img src="./assets/opencode-agent.svg" width="145" alt="OpenCode Agent Icon" />
+    </td>
+    <td>
+      <h3>Favourite Daily AI Agent: <code>OpenCode</code></h3>
+      <p>
+        Agen AI harian utama untuk alur kerja coding sehari-hari: baca repo, ubah kode, refactor, debugging, dan riset teknologi langsung dari terminal.<br/>
+        <code>mode: daily_driver</code> · <code>role: ai_coding</code> · <code>status: ACTIVE</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="./assets/ai-command-deck.svg" alt="AI Command Deck HUD" width="100%" />
+</p>
+
+| Category | AI Agent | Primary Role |
+| :--- | :--- | :--- |
+| **Daily Favorite** | **OpenCode** | Daily coding workflow, repo edits &amp; terminal tasks |
+| **Design &amp; UI** | **Claude** | Interface design, layout crafting &amp; architecture |
+| **Free &amp; Research** | **Gemini** | Free multimodal model for fast research &amp; synthesis |
+| **Problem Solving** | **Codex** | Code generation, debugging &amp; algorithmic solving |
+
+---
+
+### `04 / ABOUT ME`
 
 ```bash
 rutz@imrutz:~$ ./whoami --profile
@@ -81,11 +111,13 @@ rutz@imrutz:~$ ./whoami --profile
 > stack           : PHP, Laravel 8, Python 3, Rust, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
 > favorite_tool   : php artisan (Daily Driver)
 > toolkit_deck    : Laravel [Framework] | PHP [Language] | Python [Language] | Rust [Language] | MySQL [Database] | Docker [Tooling]
+> favorite_agent  : OpenCode (Daily Driver)
+> ai_command_deck : OpenCode [Daily] | Claude [Design] | Gemini [Free/Research] | Codex [Problem Solving]
 ```
 
 ---
 
-### `04 / DEPLOYED NODES`
+### `05 / DEPLOYED NODES`
 
 <p align="center">
   <a href="https://github.com/ImRutz/laravel-api">
@@ -101,7 +133,7 @@ rutz@imrutz:~$ ./whoami --profile
 
 ---
 
-### `05 / CONNECT & SOCIALS`
+### `06 / CONNECT & SOCIALS`
 
 <p align="center">
   <a href="https://github.com/ImRutz">
@@ -114,7 +146,7 @@ rutz@imrutz:~$ ./whoami --profile
 
 ---
 
-### `06 / API BATTLE ARENA`
+### `07 / API BATTLE ARENA`
 
 <p align="center">
   <img src="./assets/battle-arena.svg" alt="API Battle Arena — Laravel vs Legacy PHP" width="100%" />
