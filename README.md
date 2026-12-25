@@ -114,8 +114,8 @@ rutz@imrutz:~$ ./whoami --profile
 > name            : Rutz
 > location        : Indonesia
 > github          : github.com/ImRutz
-> projects        : rust-dupfind | python-api | python-toolkit | laravel-api | laravel-belajar
-> socials         : Facebook (PravaneoDiaz)
+> projects        : Spotrust | rust-dupfind | python-api | python-toolkit | laravel-api | laravel-belajar
+> socials         : Discord (imrutz)
 > focus           : Laravel · REST API · Backend Development
 > stack           : PHP, Laravel 8, Python 3, Rust, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
 > frontend_stack  : HTML5, CSS3, JavaScript (vanilla, no framework)
@@ -130,6 +130,9 @@ rutz@imrutz:~$ ./whoami --profile
 ### `05 / DEPLOYED NODES`
 
 <p align="center">
+  <a href="https://github.com/ImRutz/Spotrust">
+    <img src="https://img.shields.io/badge/Repo-Spotrust-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotrust" />
+  </a>
   <a href="https://github.com/ImRutz/rust-dupfind">
     <img src="https://img.shields.io/badge/Repo-rust--dupfind-FB923C?style=for-the-badge&logo=rust&logoColor=white" alt="rust-dupfind" />
   </a>
@@ -167,8 +170,8 @@ rutz@imrutz:~$ ./whoami --profile
   <a href="https://github.com/ImRutz">
     <img src="https://img.shields.io/badge/GitHub-ImRutz-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.facebook.com/PravaneoDiaz/">
-    <img src="https://img.shields.io/badge/Facebook-PravaneoDiaz-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  <a href="https://discord.com/users/imrutz">
+    <img src="https://img.shields.io/badge/Discord-imrutz-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
 
