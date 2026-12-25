@@ -66,23 +66,12 @@
 
 ### `02 / ARTISAN COMMAND DECK`
 
-<table>
-  <tr>
-    <td width="165" align="center">
-      <img src="./assets/suisei-mascot.svg" width="145" alt="Hoshimachi Suisei Mascot" />
-    </td>
-    <td>
-      <h3>Favourite Daily Tool: <code>python</code></h3>
-      <p>
-        Daily-driver entry point for everyday work: scripting, automation, and API prototyping in Python — from small scripts to lightweight backend tooling.<br/>
-        <code>mode: daily_driver</code> · <code>role: scripting_automation</code> · <code>status: ACTIVE</code>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/artisan-command-panel.svg?v=20261225b" alt="Artisan Command Deck Panel" width="100%" />
+</p>
 
 <p align="center">
-  <img src="./assets/command-deck.svg" alt="Artisan Toolkit Deck HUD" width="100%" />
+  <img src="./assets/command-deck.svg?v=20261225b" alt="Artisan Toolkit Deck HUD" width="100%" />
 </p>
 
 | Category | Tool | Primary Role |
@@ -101,23 +90,12 @@
 
 ### `03 / AI COMMAND DECK`
 
-<table>
-  <tr>
-    <td width="165" align="center">
-      <img src="./assets/opencode-agent.svg" width="145" alt="OpenCode Agent Icon" />
-    </td>
-    <td>
-      <h3>Favourite Daily AI Agent: <code>OpenCode</code></h3>
-      <p>
-        Main daily AI agent for everyday coding work: read repos, edit code, refactor, debug, and research tech directly from the terminal.<br/>
-        <code>mode: daily_driver</code> · <code>role: ai_coding</code> · <code>status: ACTIVE</code>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/ai-command-panel.svg?v=20261225b" alt="AI Command Deck Panel" width="100%" />
+</p>
 
 <p align="center">
-  <img src="./assets/ai-command-deck.svg" alt="AI Command Deck HUD" width="100%" />
+  <img src="./assets/ai-command-deck.svg?v=20261225b" alt="AI Command Deck HUD" width="100%" />
 </p>
 
 | Category | AI Agent | Primary Role |

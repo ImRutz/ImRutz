@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="100%" height="100%">
   <defs>
     <radialGradient id="sp-aura" cx="50%" cy="48%" r="55%">
-      <stop offset="0%" stop-color="#132a27"/>
-      <stop offset="70%" stop-color="#071211"/>
-      <stop offset="100%" stop-color="#030808"/>
+      <stop offset="0%" stop-color="#12305a"/>
+      <stop offset="70%" stop-color="#081a33"/>
+      <stop offset="100%" stop-color="#040d1c"/>
     </radialGradient>
     <linearGradient id="sp-frame" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0a1f1c"/>
-      <stop offset="100%" stop-color="#04100e"/>
+      <stop offset="0%" stop-color="#0b2142"/>
+      <stop offset="100%" stop-color="#071326"/>
     </linearGradient>
     <linearGradient id="sp-shine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%%" stop-color="#ffffff" stop-opacity="0"/>
@@ -15,9 +15,9 @@
       <stop offset="100%%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="sp-bottom" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%%" stop-color="#020810" stop-opacity="0"/>
-      <stop offset="62%%" stop-color="#020810" stop-opacity="0"/>
-      <stop offset="100%%" stop-color="#020810" stop-opacity="0.38"/>
+      <stop offset="0%%" stop-color="#061326" stop-opacity="0"/>
+      <stop offset="62%%" stop-color="#061326" stop-opacity="0"/>
+      <stop offset="100%%" stop-color="#061326" stop-opacity="0.38"/>
     </linearGradient>
     <clipPath id="sp-clip">
       <rect x="14" y="14" width="212" height="176" rx="12"/>
@@ -38,7 +38,7 @@
 </style>
 
   <rect width="240" height="240" rx="16" fill="url(#sp-aura)"/>
-  <rect x="14" y="14" width="212" height="176" rx="12" fill="url(#sp-frame)" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="14" y="14" width="212" height="176" rx="12" fill="url(#sp-frame)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
 
   <!-- reference photo inside the terminal window -->
   <g clip-path="url(#sp-art-clip)">
@@ -46,15 +46,15 @@
     <rect x="14" y="38" width="212" height="152" fill="url(#sp-bottom)"/>
     <rect x="14" y="38" width="42" height="152" fill="url(#sp-shine)" class="sp-shine"/>
     <!-- soft vignette to blend into the dark frame -->
-    <rect x="14" y="38" width="212" height="152" fill="none" stroke="#020a12" stroke-opacity="0.45" stroke-width="3"/>
+    <rect x="14" y="38" width="212" height="152" fill="none" stroke="#061326" stroke-opacity="0.45" stroke-width="3"/>
   </g>
 
   <!-- window dots + title -->
   <circle cx="28" cy="26" r="3" fill="#f87171"/>
   <circle cx="39" cy="26" r="3" fill="#fbbf24"/>
   <circle cx="50" cy="26" r="3" fill="#34d399"/>
-  <text x="212" y="29" text-anchor="end" class="sp-mono" font-size="9" font-weight="700" fill="#5eead4">artisan</text>
-  <line x1="14" y1="38" x2="226" y2="38" stroke="#1b3834" stroke-width="1"/>
+  <text x="212" y="29" text-anchor="end" class="sp-mono" font-size="9" font-weight="700" fill="#7dd3fc">artisan</text>
+  <line x1="14" y1="38" x2="226" y2="38" stroke="#1e3a5f" stroke-width="1"/>
 
   <!-- sparkles -->
   <path d="M206 48 C 207 53 209 55 214 56 C 209 57 207 59 206 64 C 205 59 203 57 198 56 C 203 55 205 53 206 48 Z" fill="#fbbf24" class="sp-twinkle"/>
