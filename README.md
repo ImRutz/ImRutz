@@ -67,11 +67,11 @@
 ### `02 / ARTISAN COMMAND DECK`
 
 <p align="center">
-  <img src="./assets/artisan-command-panel.svg?v=20261225b" alt="Artisan Command Deck Panel" width="100%" />
+  <img src="./assets/artisan-command-panel.svg?v=20261225c" alt="Artisan Command Deck Panel" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/command-deck.svg?v=20261225b" alt="Artisan Toolkit Deck HUD" width="100%" />
+  <img src="./assets/command-deck.svg?v=20261225c" alt="Artisan Toolkit Deck HUD" width="100%" />
 </p>
 
 | Category | Tool | Primary Role |
@@ -91,11 +91,11 @@
 ### `03 / AI COMMAND DECK`
 
 <p align="center">
-  <img src="./assets/ai-command-panel.svg?v=20261225b" alt="AI Command Deck Panel" width="100%" />
+  <img src="./assets/ai-command-panel.svg?v=20261225c" alt="AI Command Deck Panel" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/ai-command-deck.svg?v=20261225b" alt="AI Command Deck HUD" width="100%" />
+  <img src="./assets/ai-command-deck.svg?v=20261225c" alt="AI Command Deck HUD" width="100%" />
 </p>
 
 | Category | AI Agent | Primary Role |
@@ -181,7 +181,7 @@ rutz@imrutz:~$ ./whoami --profile
 ### `07 / API BATTLE ARENA`
 
 <p align="center">
-  <img src="./assets/battle-arena.svg" alt="API Battle Arena — Python vs Rust" width="100%" />
+  <img src="./assets/battle-arena.svg?v=20261225c" alt="API Battle Arena — Python vs Rust" width="100%" />
 </p>
 
 <p align="center">

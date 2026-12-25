@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 316" width="100%" height="100%">
   <defs>
     <linearGradient id="ar-bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#04110f"/>
-      <stop offset="100%" stop-color="#020807"/>
+      <stop offset="0%" stop-color="#0d2142"/>
+      <stop offset="100%" stop-color="#071326"/>
     </linearGradient>
     <linearGradient id="ar-stage-bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#061412"/>
-      <stop offset="50%" stop-color="#030c0b"/>
-      <stop offset="100%" stop-color="#061412"/>
+      <stop offset="0%" stop-color="#0b1d38"/>
+      <stop offset="50%" stop-color="#061326"/>
+      <stop offset="100%" stop-color="#0b1d38"/>
     </linearGradient>
     <linearGradient id="ar-hp-grad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#d97706"/>
@@ -48,11 +48,11 @@
 </style>
 
   <rect width="900" height="316" rx="12" fill="url(#ar-bg)"/>
-  <rect x="1" y="1" width="898" height="314" rx="11" fill="none" stroke="#1e3a36" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="314" rx="11" fill="none" stroke="#27496d" stroke-width="1.5"/>
 
   <!-- header strip -->
-  <path d="M 2 12 Q 2 2 12 2 L 888 2 Q 898 2 898 12 L 898 30 L 2 30 Z" fill="#071917"/>
-  <line x1="2" y1="30" x2="898" y2="30" stroke="#1b3834" stroke-width="1"/>
+  <path d="M 2 12 Q 2 2 12 2 L 888 2 Q 898 2 898 12 L 898 30 L 2 30 Z" fill="#0b1d38"/>
+  <line x1="2" y1="30" x2="898" y2="30" stroke="#1e3a5f" stroke-width="1"/>
   <text x="18" y="20" class="ar-mono" font-size="11" font-weight="700" fill="#e2e8f0">API BATTLE ARENA</text>
   <text x="160" y="20" class="ar-mono" font-size="10.5" fill="#5eead4">// PYTHON vs RUST · LIVE MATCH</text>
   <g transform="translate(792, 8)">
@@ -62,12 +62,12 @@
   </g>
 
   <!-- stage -->
-  <rect x="20" y="42" width="860" height="140" rx="8" fill="url(#ar-stage-bg)" stroke="#163532" stroke-width="1.2"/>
+  <rect x="20" y="42" width="860" height="140" rx="8" fill="url(#ar-stage-bg)" stroke="#27496d" stroke-width="1.2"/>
 
   <!-- left fighter -->
   <text x="40" y="72" class="ar-mono" font-size="21" font-weight="700" letter-spacing="1.5" fill="#fbbf24">PYTHON</text>
   <text x="40" y="87" class="ar-mono" font-size="9.5" fill="#5eead4">python3 · scripting · automation &amp; API</text>
-  <rect x="40" y="95" width="300" height="14" rx="4" fill="#0a201e" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="40" y="95" width="300" height="14" rx="4" fill="#0a2540" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1"/>
   <rect x="42" y="97" width="296" height="10" rx="3" fill="url(#ar-hp-grad)" class="ar-hp-l" style="transform-origin:42px 102px"/>
   <text x="40" y="128" class="ar-mono" font-size="10" fill="#fde68a">ATK 96 <tspan fill="#78350f">·</tspan> DEF 88 <tspan fill="#78350f">·</tspan> SPD 97 <tspan fill="#78350f">·</tspan> <tspan fill="#34d399">HP 100%%</tspan></text>
   <text x="40" y="146" class="ar-mono" font-size="9.5" fill="#ca8a04">passive: <tspan fill="#fde68a">batteries_included</tspan> — stdlib, scripting &amp; automation cepat</text>
@@ -83,7 +83,7 @@
   <text x="860" y="164" text-anchor="end" class="ar-mono" font-size="9.5" fill="#ca8a04">skill: <tspan fill="#fdba74">cargo build --release</tspan> <tspan fill="#7c2d12">|</tspan> <tspan fill="#fdba74">cargo test</tspan></text>
 
   <!-- VS emblem -->
-  <circle cx="450" cy="108" r="31" fill="#0a201e" stroke="#fbbf24" stroke-opacity="0.8" stroke-width="1.4"/>
+  <circle cx="450" cy="108" r="31" fill="#0a2540" stroke="#fbbf24" stroke-opacity="0.8" stroke-width="1.4"/>
   <circle cx="450" cy="108" r="25" fill="none" stroke="#fbbf24" stroke-opacity="0.25" stroke-width="1" class="ar-pulse"/>
   <text x="450" y="115" text-anchor="middle" class="ar-mono" font-size="25" font-weight="700" fill="#fbbf24" filter="url(#ar-glow)">VS</text>
   <text x="450" y="62" text-anchor="middle" class="ar-mono" font-size="9" fill="#ca8a04">ROUND 8</text>
@@ -94,7 +94,7 @@
   <line x1="558" y1="102" x2="483" y2="102" stroke="#fb923c" stroke-opacity="0.45" stroke-width="1.4" class="ar-flow"/>
 
   <!-- battle log -->
-  <rect x="20" y="194" width="560" height="100" rx="6" fill="#020707" stroke="#d97706" stroke-width="1.15"/>
+  <rect x="20" y="194" width="560" height="100" rx="6" fill="#061326" stroke="#d97706" stroke-width="1.15"/>
   <text x="34" y="207" class="ar-mono" font-size="9" font-weight="700" letter-spacing="1.4" fill="#facc15">▾ BATTLE LOG</text>
   <text x="566" y="207" text-anchor="end" class="ar-mono" font-size="9" fill="#ca8a04">[tail -f]</text>
   <text x="34" y="224" class="ar-mono" font-size="10" fill="#5eead4">&gt; python3 app.py → <tspan fill="#34d399" font-weight="700">200 OK</tspan></text><text x="560" y="224" text-anchor="end" class="ar-mono" font-size="10" font-weight="700" fill="#fbbf24">+200 XP</text>
@@ -104,11 +104,11 @@
     <text x="34" y="288" class="ar-mono" font-size="10" fill="#5eead4">&gt; pytest -q → <tspan fill="#34d399" font-weight="700">ALL PASS</tspan></text><text x="560" y="288" text-anchor="end" class="ar-mono" font-size="10" font-weight="700" fill="#facc15">WIN</text>
 
   <!-- scoreboard -->
-  <rect x="592" y="194" width="288" height="100" rx="6" fill="#020707" stroke="#163532" stroke-width="1.15"/>
+  <rect x="592" y="194" width="288" height="100" rx="6" fill="#061326" stroke="#27496d" stroke-width="1.15"/>
   <text x="606" y="211" class="ar-mono" font-size="9" font-weight="700" letter-spacing="1.4" fill="#5eead4">▾ SCOREBOARD</text>
   <text x="606" y="236" class="ar-mono" font-size="17" font-weight="700" fill="#fbbf24">PYTHON <tspan fill="#fde68a">9800</tspan></text>
   <text x="606" y="256" class="ar-mono" font-size="12" fill="#fb923c">RUST 7400</text>
-  <rect x="606" y="265" width="260" height="4" rx="2" fill="#0f2a27"/>
+  <rect x="606" y="265" width="260" height="4" rx="2" fill="#0f2a47"/>
   <rect x="606" y="265" width="212" height="4" rx="2" fill="#fbbf24"/>
   <text x="606" y="285" class="ar-mono" font-size="9" fill="#34d399">COMBO x8 <tspan fill="#78350f">·</tspan> <tspan fill="#5eead4">ALL TESTS PASS</tspan></text>
 
