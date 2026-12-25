@@ -4,7 +4,7 @@
 <!-- ===================================================================== -->
 
 <p align="center">
-  <img src="./assets/hero-banner.svg" alt="Rutz Laravel Artisan Terminal Banner" width="100%" />
+  <img src="./assets/hero-banner.svg?v=20261225a" alt="Rutz Laravel Artisan Terminal Banner" width="100%" />
 </p>
 
 <p align="center">
