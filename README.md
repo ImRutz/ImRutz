@@ -35,7 +35,7 @@
   Patches <code>xpui.spa</code> (classic single-bundle and modern split-layout builds, Spotify 1.2.63.394 &rarr; 1.3.14.3042),
   <code>Spotify.exe</code> and <code>Spotify.dll</code> (including SpotX's semantic x64 DLL layer + signature removal),
   with one-command backup, restore and verification.<br/>
-  Auto-patches itself after Spotify updates (scheduled task + self-update), one-click <code>.bat</code> launchers, all-in-one PowerShell installer and a public OCI package on GHCR.</sub>
+  Auto-patches itself after Spotify updates (v0.3.3: hidden <code>wscript</code> scheduled task, no console popup + no-window self-update from GHCR), one-click <code>.bat</code> launchers, all-in-one PowerShell installer and a public OCI package on GHCR.</sub>
 </p>
 
 ---
@@ -115,7 +115,7 @@ rutz@imrutz:~$ ./whoami --profile
 > location        : Indonesia
 > github          : github.com/ImRutz
 > projects        : Rutz Game | SpotRust | rust-dupfind | python-api | python-toolkit | laravel-api | laravel-belajar
-> featured_repo   : SpotRust (v0.3.2) - SpotX-style ad-block patcher for Spotify desktop, written in Rust; auto-patches after Spotify updates and self-updates
+> featured_repo   : SpotRust (v0.3.3) - SpotX-style ad-block patcher for Spotify desktop, written in Rust; hidden auto-patch task (no console popup), self-updates from GHCR
 > socials         : Discord (imrutz)
 > focus           : Laravel · REST API · Backend Development
 > stack           : PHP, Laravel 8, Python 3, Rust, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
