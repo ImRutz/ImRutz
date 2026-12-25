@@ -21,17 +21,17 @@
 ### `00 / FEATURED PROJECT`
 
 <p align="center">
-  <a href="https://github.com/ImRutz/Spotrust">
-    <img src="https://img.shields.io/badge/Spotrust-Ad--block%20patcher%20for%20Spotify%20desktop-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotrust" />
+  <a href="https://github.com/ImRutz/SpotRust">
+    <img src="https://img.shields.io/badge/SpotRust-Ad--block%20patcher%20for%20Spotify%20desktop-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="SpotRust" />
   </a>
   <img src="https://img.shields.io/badge/Rust-native%20binary-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/SpotX-compatible-2dd4bf?style=for-the-badge" alt="SpotX compatible" />
-  <a href="https://github.com/ImRutz/Spotrust/releases/latest"><img src="https://img.shields.io/github/v/release/ImRutz/Spotrust?color=fb923c&label=release&style=for-the-badge" alt="Latest release" /></a>
-  <a href="https://github.com/ImRutz/Spotrust/pkgs/container/spotrust"><img src="https://img.shields.io/badge/ghcr.io-imrutz%2Fspotrust-2496ed?logo=github&logoColor=white&style=for-the-badge" alt="GHCR package" /></a>
+  <a href="https://github.com/ImRutz/SpotRust/releases/latest"><img src="https://img.shields.io/github/v/release/ImRutz/SpotRust?color=fb923c&label=release&style=for-the-badge" alt="Latest release" /></a>
+  <a href="https://github.com/ImRutz/SpotRust/pkgs/container/spotrust"><img src="https://img.shields.io/badge/ghcr.io-imrutz%2Fspotrust-2496ed?logo=github&logoColor=white&style=for-the-badge" alt="GHCR package" /></a>
 </p>
 
 <p align="center">
-  <sub><b>Spotrust</b> &mdash; SpotX-style ad-block patcher for the Spotify desktop client, written in Rust.<br/>
+  <sub><b>SpotRust</b> &mdash; SpotX-style ad-block patcher for the Spotify desktop client, written in Rust.<br/>
   Patches <code>xpui.spa</code> (classic single-bundle and modern split-layout builds, Spotify 1.2.63.394 &rarr; 1.3.14.3042),
   <code>Spotify.exe</code> and <code>Spotify.dll</code> (including SpotX's semantic x64 DLL layer + signature removal),
   with one-command backup, restore and verification.<br/>
@@ -136,8 +136,8 @@ rutz@imrutz:~$ ./whoami --profile
 > name            : Rutz
 > location        : Indonesia
 > github          : github.com/ImRutz
-> projects        : Spotrust | rust-dupfind | python-api | python-toolkit | laravel-api | laravel-belajar
-> featured_repo   : Spotrust (v0.3.0) - SpotX-style ad-block patcher for Spotify desktop, written in Rust; auto-patches after Spotify updates and self-updates
+> projects        : SpotRust | rust-dupfind | python-api | python-toolkit | laravel-api | laravel-belajar
+> featured_repo   : SpotRust (v0.3.2) - SpotX-style ad-block patcher for Spotify desktop, written in Rust; auto-patches after Spotify updates and self-updates
 > socials         : Discord (imrutz)
 > focus           : Laravel · REST API · Backend Development
 > stack           : PHP, Laravel 8, Python 3, Rust, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
@@ -153,8 +153,8 @@ rutz@imrutz:~$ ./whoami --profile
 ### `05 / DEPLOYED NODES`
 
 <p align="center">
-  <a href="https://github.com/ImRutz/Spotrust">
-    <img src="https://img.shields.io/badge/Repo-Spotrust-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotrust" />
+  <a href="https://github.com/ImRutz/SpotRust">
+    <img src="https://img.shields.io/badge/Repo-SpotRust-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="SpotRust" />
   </a>
   <a href="https://github.com/ImRutz/rust-dupfind">
     <img src="https://img.shields.io/badge/Repo-rust--dupfind-FB923C?style=for-the-badge&logo=rust&logoColor=white" alt="rust-dupfind" />

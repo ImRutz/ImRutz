@@ -90,7 +90,7 @@
   <text x="356" y="156" class="hb-mono" font-size="10.5" fill="#60a5fa">Full Name    : <tspan fill="#e0f2fe" font-weight="700">Rutz</tspan></text>
   <text x="356" y="176" class="hb-mono" font-size="10.5" fill="#60a5fa">Location     : <tspan fill="#bae6fd">Indonesia</tspan></text>
   <text x="356" y="196" class="hb-mono" font-size="10.5" fill="#60a5fa">GitHub       : <tspan fill="#5eead4">github.com/ImRutz</tspan></text>
-  <text x="356" y="216" class="hb-mono" font-size="10.5" fill="#60a5fa">Projects     : <tspan fill="#5eead4">Spotrust</tspan> <tspan fill="#1e40af">|</tspan> <tspan fill="#5eead4">rust-dupfind</tspan> <tspan fill="#1e40af">|</tspan> <tspan fill="#5eead4">python-api</tspan></text>
+  <text x="356" y="216" class="hb-mono" font-size="10.5" fill="#60a5fa">Projects     : <tspan fill="#5eead4">SpotRust</tspan> <tspan fill="#1e40af">|</tspan> <tspan fill="#5eead4">rust-dupfind</tspan> <tspan fill="#1e40af">|</tspan> <tspan fill="#5eead4">python-api</tspan></text>
   <text x="356" y="236" class="hb-mono" font-size="10.5" fill="#60a5fa">Socials      : <tspan fill="#bae6fd">Discord @imrutz</tspan></text>
   <text x="356" y="256" class="hb-mono" font-size="10.5" fill="#60a5fa">Focus        : <tspan fill="#7dd3fc">Laravel · REST API · Backend Development</tspan></text>
   <text x="356" y="276" class="hb-mono" font-size="10.5" fill="#60a5fa">Core Stack   : <tspan fill="#bae6fd">PHP, Laravel 8, <tspan fill="#38bdf8">Python</tspan>, <tspan fill="#93c5fd">Rust</tspan>, MySQL, Docker, <tspan fill="#fdba74">HTML</tspan>, <tspan fill="#7dd3fc">CSS</tspan>, <tspan fill="#fde047">JS</tspan></tspan></text>
