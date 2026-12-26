@@ -114,7 +114,7 @@ rutz@imrutz:~$ ./whoami --profile
 > name            : Rutz
 > location        : Indonesia
 > github          : github.com/ImRutz
-> projects        : Rutz Game | SpotRust | rust-dupfind | python-api | python-toolkit | laravel-api | laravel-belajar
+> projects        : Rutz Game | SpotRust | rust-dupfind | python-api | python-toolkit | laravel-api | Learning Laravel
 > featured_repo   : SpotRust (v0.3.3) - SpotX-style ad-block patcher for Spotify desktop, written in Rust; hidden auto-patch task (no console popup), self-updates from GHCR
 > socials         : Discord (imrutz)
 > focus           : Laravel · REST API · Backend Development
@@ -153,7 +153,7 @@ rutz@imrutz:~$ ./whoami --profile
     <img src="https://img.shields.io/badge/Repo-laravel--api-F59E0B?style=for-the-badge&logo=laravel&logoColor=white" alt="laravel-api" />
   </a>
   <a href="https://github.com/ImRutz/laravel-belajar">
-    <img src="https://img.shields.io/badge/Repo-laravel--belajar-14B8A6?style=for-the-badge&logo=laravel&logoColor=white" alt="laravel-belajar" />
+    <img src="https://img.shields.io/badge/Repo-Learning_Laravel-14B8A6?style=for-the-badge&logo=laravel&logoColor=white" alt="Learning Laravel" />
   </a>
   <a href="https://github.com/ImRutz/portfolio">
     <img src="https://img.shields.io/badge/Repo-portfolio-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="portfolio" />
