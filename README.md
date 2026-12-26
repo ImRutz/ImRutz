@@ -152,7 +152,7 @@ rutz@imrutz:~$ ./whoami --profile
   <a href="https://github.com/ImRutz/laravel-api">
     <img src="https://img.shields.io/badge/Repo-laravel--api-F59E0B?style=for-the-badge&logo=laravel&logoColor=white" alt="laravel-api" />
   </a>
-  <a href="https://github.com/ImRutz/laravel-belajar">
+  <a href="https://github.com/ImRutz/learning-laravel">
     <img src="https://img.shields.io/badge/Repo-Learning_Laravel-14B8A6?style=for-the-badge&logo=laravel&logoColor=white" alt="Learning Laravel" />
   </a>
   <a href="https://github.com/ImRutz/portfolio">
