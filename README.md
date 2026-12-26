@@ -114,7 +114,7 @@ rutz@imrutz:~$ ./whoami --profile
 > name            : Rutz
 > location        : Indonesia
 > github          : github.com/ImRutz
-> projects        : Rutz Game | SpotRust | rust-dupfind | python-api | python-toolkit | laravel-api | Learning Laravel
+> projects        : Larut | Rutz Game | SpotRust | rust-dupfind | python-api | python-toolkit | laravel-api | Learning Laravel
 > featured_repo   : SpotRust (v0.3.3) - SpotX-style ad-block patcher for Spotify desktop, written in Rust; hidden auto-patch task (no console popup), self-updates from GHCR
 > socials         : Discord (imrutz)
 > focus           : Laravel · REST API · Backend Development
@@ -131,6 +131,9 @@ rutz@imrutz:~$ ./whoami --profile
 ### `05 / DEPLOYED NODES`
 
 <p align="center">
+  <a href="https://github.com/ImRutz/larut">
+    <img src="https://img.shields.io/badge/Repo-larut-FF6A3D?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="larut" />
+  </a>
   <a href="https://github.com/ImRutz/rattle-game-shop">
     <img src="https://img.shields.io/badge/Repo-rattle--game--shop-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="rattle-game-shop" />
   </a>
