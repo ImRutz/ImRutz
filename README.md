@@ -13,7 +13,7 @@
 
 <p align="center">
   <b><code>LARAVEL × PHP × PYTHON × RUST × HTML × CSS × JS × REST API</code></b><br/>
-  <sub>Backend Developer · building REST APIs with Laravel 8, MySQL, and Docker — plus Python &amp; Rust for scripts, APIs, and systems work, and HTML, CSS &amp; JavaScript on the frontend.</sub>
+  <sub>Backend Developer · building REST APIs with Laravel 12, MySQL, and Docker — plus Python &amp; Rust for scripts, APIs, desktop apps, and systems work, and HTML, CSS &amp; JavaScript on the frontend.</sub>
 </p>
 
 ---
@@ -21,21 +21,21 @@
 ### `00 / FEATURED PROJECT`
 
 <p align="center">
-  <a href="https://github.com/ImRutz/SpotRust">
-    <img src="https://img.shields.io/badge/SpotRust-Ad--block%20patcher%20for%20Spotify%20desktop-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="SpotRust" />
+  <a href="https://github.com/ImRutz/hp-bridge">
+    <img src="https://img.shields.io/badge/HPBridge-Android%20%E2%86%94%20Windows%20companion-0F766E?style=for-the-badge&logo=android&logoColor=white" alt="HPBridge" />
   </a>
-  <img src="https://img.shields.io/badge/Rust-native%20binary-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/SpotX-compatible-2dd4bf?style=for-the-badge" alt="SpotX compatible" />
-  <a href="https://github.com/ImRutz/SpotRust/releases/latest"><img src="https://img.shields.io/github/v/release/ImRutz/SpotRust?color=fb923c&label=release&style=for-the-badge" alt="Latest release" /></a>
-  <a href="https://github.com/ImRutz/SpotRust/pkgs/container/spotrust"><img src="https://img.shields.io/badge/ghcr.io-imrutz%2Fspotrust-2496ed?logo=github&logoColor=white&style=for-the-badge" alt="GHCR package" /></a>
+  <img src="https://img.shields.io/badge/Rust-native%20desktop-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust desktop" />
+  <img src="https://img.shields.io/badge/egui%20%2B%20adb%20%2B%20ffmpeg-2dd4bf?style=for-the-badge" alt="egui, adb and ffmpeg" />
+  <a href="https://github.com/ImRutz/hp-bridge/releases/latest"><img src="https://img.shields.io/github/v/release/ImRutz/hp-bridge?color=fb923c&label=release&style=for-the-badge" alt="Latest release" /></a>
+  <img src="https://img.shields.io/badge/tests-38%20passing-22c55e?style=for-the-badge" alt="38 tests" />
 </p>
 
 <p align="center">
-  <sub><b>SpotRust</b> &mdash; SpotX-style ad-block patcher for the Spotify desktop client, written in Rust.<br/>
-  Patches <code>xpui.spa</code> (classic single-bundle and modern split-layout builds, Spotify 1.2.63.394 &rarr; 1.3.14.3042),
-  <code>Spotify.exe</code> and <code>Spotify.dll</code> (including SpotX's semantic x64 DLL layer + signature removal),
-  with one-command backup, restore and verification.<br/>
-  Auto-patches itself after Spotify updates (v0.3.3: hidden <code>wscript</code> scheduled task, no console popup + no-window self-update from GHCR), one-click <code>.bat</code> launchers, all-in-one PowerShell installer and a public OCI package on GHCR.</sub>
+  <sub><b>HPBridge</b> &mdash; my Android phone, natively bridged to Windows in Rust + egui.<br/>
+  Ten pages in one portable desktop app: notifications, live H.264 &rarr; MJPEG remote control at ~30 fps via <code>adb</code> + <code>ffmpeg</code>,
+  files, incremental photo backup, clipboard and notes &mdash; no browser, no server, no telemetry, just a local atomic <code>store.json</code>.<br/>
+  v1.0.0: 38 unit tests, end-to-end tested on an Infinix HOT 20S (Android 12), auto-detects USB or Wi-Fi (<code>adb tcpip 5555</code>),
+  falls back to a full simulated Xiaomi 15 demo mode, and ships as a ~10 MB <code>hp-bridge.exe</code> or a ready-to-run zip.</sub>
 </p>
 
 ---
@@ -47,7 +47,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Laravel%208-Framework-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 8" />
+  <img src="https://img.shields.io/badge/Laravel%2012-Framework-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 12" />
   <img src="https://img.shields.io/badge/REST%20API-Backend-0F766E?style=for-the-badge&logo=json&logoColor=white" alt="REST API" />
 </p>
 
@@ -77,7 +77,7 @@
 | Category | Tool | Primary Role |
 | :--- | :--- | :--- |
 | **Daily Favorite** | **Python 3** | Scripts, automation, API prototyping |
-| **Framework** | **Laravel 8** | REST API, routing, Eloquent & migration |
+| **Framework** | **Laravel 12** | REST API, routing, Eloquent & migration |
 | **Language** | **PHP 8** | Business logic & backend processing |
 | **Language** | **Rust** | Systems programming, CLI, memory-safe tooling |
 | **Language** | **HTML5** | Semantic markup, accessible page structure |
@@ -114,14 +114,14 @@ rutz@imrutz:~$ ./whoami --profile
 > name            : Rutz
 > location        : Indonesia
 > github          : github.com/ImRutz
-> projects        : Larut | Rutz Game | SpotRust | rust-dupfind | python-api | python-toolkit | laravel-api | Learning Laravel
-> featured_repo   : SpotRust (v0.3.3) - SpotX-style ad-block patcher for Spotify desktop, written in Rust; hidden auto-patch task (no console popup), self-updates from GHCR
+> projects        : HPBridge | Suistream | Larut | Rutz Game | SpotRust | rust-dupfind | python-api | python-toolkit | laravel-api | Learning Laravel
+> featured_repo   : HPBridge (v1.0.0) - native Android <-> Windows companion in Rust + egui; ~30 fps remote control via adb + ffmpeg, notifications, files, photo backup, clipboard & notes
 > socials         : Discord (imrutz)
-> focus           : Laravel · REST API · Backend Development
-> stack           : PHP, Laravel 8, Python 3, Rust, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
+> focus           : Laravel · REST API · Backend & Desktop Development
+> stack           : PHP, Laravel 12, Python 3, Rust, egui, MySQL, Docker, Git, Postman, HTML, CSS, JavaScript
 > frontend_stack  : HTML5, CSS3, JavaScript (vanilla, no framework)
 > favorite_tool   : python (Daily Driver)
-> toolkit_deck    : Python [Daily Driver] | Laravel [Framework] | PHP [Language] | Rust [Language] | HTML [Language] | CSS [Language] | JavaScript [Language] | MySQL [Database] | Docker [Tooling]
+> toolkit_deck    : Python [Daily Driver] | Laravel [Framework] | PHP [Language] | Rust [Language] | egui [Desktop UI] | HTML [Language] | CSS [Language] | JavaScript [Language] | MySQL [Database] | Docker [Tooling]
 > favorite_agent  : OpenCode (Daily Driver)
 > ai_command_deck : OpenCode [Daily] | Claude [Design] | Gemini [Free/Research] | Codex [Problem Solving]
 ```
@@ -131,6 +131,12 @@ rutz@imrutz:~$ ./whoami --profile
 ### `05 / DEPLOYED NODES`
 
 <p align="center">
+  <a href="https://github.com/ImRutz/hp-bridge">
+    <img src="https://img.shields.io/badge/Repo-hp--bridge-0F766E?style=for-the-badge&logo=android&logoColor=white" alt="hp-bridge" />
+  </a>
+  <a href="https://github.com/ImRutz/suistream">
+    <img src="https://img.shields.io/badge/Repo-suistream-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="suistream" />
+  </a>
   <a href="https://github.com/ImRutz/larut">
     <img src="https://img.shields.io/badge/Repo-larut-FF6A3D?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="larut" />
   </a>
